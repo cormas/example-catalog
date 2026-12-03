@@ -21,7 +21,7 @@
         {
           "url": "https://github.com/cormas/demo-aggregates",
           "ref": "dev",
-          "commit": "ce43e46969cab322e6094f3959c6f551054567f8",
+          "commit": "15f05d5c791f36d8df100f645c9ac28acb3e0668",
           "cormas": "1.0-dev"
         }
       ],
@@ -35,7 +35,7 @@
         {
           "url": "https://github.com/cormas/diffuse-model",
           "ref": "dev",
-          "commit": "29eec7341f5806d42a8f7b83ece261110b822845",
+          "commit": "ca57eaaff381028a2896d7ddae7cefea92c79ac5",
           "cormas": "1.0-dev"
         }
       ],
@@ -49,7 +49,7 @@
         {
           "url": "https://github.com/cormas/ecec-model",
           "ref": "dev",
-          "commit": "906560eedcff8d6d7e1e33e05025cdd3d2aaa759",
+          "commit": "ff9e16051937ed817caf0f251772a733221be71b",
           "cormas": "1.0-dev"
         }
       ],
@@ -63,7 +63,7 @@
         {
           "url": "https://github.com/cormas/firefighters-model",
           "ref": "dev",
-          "commit": "1266028fb9a18aabf7a071d52646a32057abe7d8",
+          "commit": "0336a2e4e21f3545042d14bd300803e42adc8975",
           "cormas": "1.0-dev"
         }
       ],
@@ -77,7 +77,7 @@
         {
           "url": "https://github.com/cormas/griffeath-model",
           "ref": "dev",
-          "commit": "1dede6ff014286bb259a3f5570679e7fb0039b0b",
+          "commit": "d3f952164beaf675552b23dd62096aa54a7a5912",
           "cormas": "1.0-dev"
         }
       ],
@@ -91,7 +91,7 @@
         {
           "url": "https://github.com/cormas/robot-forager-model",
           "ref": "dev",
-          "commit": "02a57784477d93ce4144c6faf4bb5d4662b80da3",
+          "commit": "77b0b673aecb4fffa46804066c25e414b92b054d",
           "cormas": "1.0-dev"
         }
       ],
@@ -105,7 +105,7 @@
         {
           "url": "https://github.com/cormas/shelling-model",
           "ref": "dev",
-          "commit": "7d337a7c8ece04b901a920c4ffbcc95fb6cbddb9",
+          "commit": "09b64384ae4ce378d815ddedbc1fb6b49845094b",
           "cormas": "1.0-dev"
         }
       ],
@@ -119,7 +119,7 @@
         {
           "url": "https://github.com/cormas/Spatialized-Prisoners-Dilemma-model",
           "ref": "dev",
-          "commit": "23682b5d1472b3bbff41db2ab2c7adbe0ae4502f",
+          "commit": "5a927dc8896aed70522d53b96b808960fbdd35b7",
           "cormas": "1.0-dev"
         }
       ],
@@ -133,7 +133,7 @@
         {
           "url": "https://github.com/cormas/wolf-sheep-predation-model",
           "ref": "dev",
-          "commit": "1f1e8d92660d9c076f512075df0f9e0cb1ed1bf9",
+          "commit": "9d0b7a7d27fcee0383bbc953a3199709a08a97ce",
           "cormas": "1.0-dev"
         }
       ],
@@ -147,7 +147,7 @@
         {
           "url": "https://github.com/cormas/wolf-sheep-predation-shepherds-model",
           "ref": "dev",
-          "commit": "a2fadb86cfbd1ab11af8ca8a31476977a8ebef9a",
+          "commit": "65b9aea44ff4a8b150349d0d89b90f9364bcf1d8",
           "cormas": "1.0-dev"
         }
       ],

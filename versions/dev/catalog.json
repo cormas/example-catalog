@@ -49,7 +49,7 @@
         {
           "url": "https://github.com/cormas/ecec-model",
           "ref": "dev",
-          "commit": "ff9e16051937ed817caf0f251772a733221be71b",
+          "commit": "ea9aeb57d1643dc0df68a3f01b7da714e4ce7c21",
           "cormas": "1.0-dev"
         }
       ],
@@ -133,7 +133,7 @@
         {
           "url": "https://github.com/cormas/wolf-sheep-predation-model",
           "ref": "dev",
-          "commit": "9d0b7a7d27fcee0383bbc953a3199709a08a97ce",
+          "commit": "07a5cf0d987eea186e57907783d8cb7986617648",
           "cormas": "1.0-dev"
         }
       ],
@@ -147,7 +147,7 @@
         {
           "url": "https://github.com/cormas/wolf-sheep-predation-shepherds-model",
           "ref": "dev",
-          "commit": "65b9aea44ff4a8b150349d0d89b90f9364bcf1d8",
+          "commit": "5a435c557be240e4979924d8df26aa699443326a",
           "cormas": "1.0-dev"
         }
       ],
